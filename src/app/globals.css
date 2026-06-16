@@ -1,0 +1,181 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f8fafc;
+  --foreground: #0f172a;
+  --brand: #16a34a;
+  --brand-dark: #15803d;
+  --brand-light: #22c55e;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --card: #ffffff;
+  --surface: #f1f5f9;
+  --glass: rgba(255, 255, 255, 0.72);
+  --glass-border: rgba(255, 255, 255, 0.45);
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.04);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.06), 0 2px 4px -2px rgb(0 0 0 / 0.04);
+  --shadow-lg: 0 10px 25px -5px rgb(0 0 0 / 0.08), 0 8px 10px -6px rgb(0 0 0 / 0.04);
+  --shadow-xl: 0 20px 40px -12px rgb(0 0 0 / 0.12);
+}
+
+.dark {
+  --background: #070b14;
+  --foreground: #f1f5f9;
+  --muted: #94a3b8;
+  --border: #1e293b;
+  --card: #0f172a;
+  --surface: #111827;
+  --glass: rgba(15, 23, 42, 0.75);
+  --glass-border: rgba(148, 163, 184, 0.15);
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.25);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.3);
+  --shadow-lg: 0 10px 25px -5px rgb(0 0 0 / 0.4);
+  --shadow-xl: 0 20px 40px -12px rgb(0 0 0 / 0.5);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-brand: var(--brand);
+  --color-brand-dark: var(--brand-dark);
+  --color-brand-light: var(--brand-light);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-card: var(--card);
+  --color-surface: var(--surface);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  letter-spacing: -0.01em;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.8;
+  }
+  70% {
+    transform: scale(1.08);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.08);
+    opacity: 0;
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.6s ease-out forwards;
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.8s ease-out forwards;
+}
+
+.animate-scale-in {
+  animation: scale-in 0.3s ease-out forwards;
+}
+
+.section-padding {
+  @apply px-4 py-12 sm:px-6 lg:px-8 lg:py-16;
+}
+
+.section-container {
+  @apply mx-auto max-w-7xl;
+}
+
+.section-eyebrow {
+  @apply mb-4 inline-flex items-center gap-2 rounded-full border border-brand/20 bg-brand/5 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.2em] text-brand;
+}
+
+.section-heading {
+  @apply text-3xl font-extrabold tracking-tight sm:text-4xl lg:text-5xl;
+}
+
+.section-subheading {
+  @apply mt-4 max-w-2xl text-base leading-relaxed text-muted sm:text-lg;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl bg-brand px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-brand/25 transition-all duration-300 hover:-translate-y-0.5 hover:bg-brand-dark hover:shadow-xl hover:shadow-brand/35 active:translate-y-0 active:scale-[0.98];
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl border-2 border-foreground/10 bg-card px-6 py-3.5 text-sm font-semibold text-foreground shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-brand/40 hover:text-brand hover:shadow-md active:translate-y-0 active:scale-[0.98];
+}
+
+.btn-outline {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl border border-border bg-card px-5 py-2.5 text-sm font-semibold text-foreground shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-brand/50 hover:text-brand hover:shadow-md active:scale-[0.98];
+}
+
+.btn-whatsapp {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl bg-[#25D366] px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-[#25D366]/25 transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#1fb855] hover:shadow-xl hover:shadow-[#25D366]/35 active:translate-y-0 active:scale-[0.98];
+}
+
+.input-field {
+  @apply w-full rounded-xl border border-border/80 bg-background/80 px-4 py-3.5 text-sm outline-none backdrop-blur-sm transition-all duration-200 focus:border-brand focus:ring-2 focus:ring-brand/20;
+}
+
+.card {
+  @apply rounded-2xl border border-border/80 bg-card shadow-[var(--shadow-md)] transition-all duration-300;
+}
+
+.card-hover {
+  @apply hover:-translate-y-1.5 hover:border-brand/30 hover:shadow-[var(--shadow-xl)];
+}
+
+.card-premium {
+  @apply rounded-3xl border border-border/70 bg-card shadow-[var(--shadow-lg)] backdrop-blur-sm;
+}
+
+.glass-panel {
+  @apply rounded-2xl border border-[var(--glass-border)] bg-[var(--glass)] shadow-[var(--shadow-xl)] backdrop-blur-2xl;
+}
+
+.glass-modal {
+  @apply rounded-3xl border border-[var(--glass-border)] bg-[var(--glass)] shadow-[var(--shadow-xl)] backdrop-blur-2xl;
+}

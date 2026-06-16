@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none" role="img" aria-label="Kedar Edits editing workstation">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#14532d"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="120" y1="80" x2="520" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111827"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="600" rx="32" fill="url(#bg)"/>
+  <rect x="40" y="40" width="720" height="520" rx="24" fill="#16a34a" fill-opacity="0.08"/>
+  <rect x="100" y="70" width="420" height="280" rx="18" fill="url(#screen)" stroke="#22c55e" stroke-width="3" filter="url(#glow)"/>
+  <rect x="120" y="90" width="380" height="200" rx="10" fill="#0b1120"/>
+  <rect x="140" y="110" width="120" height="8" rx="4" fill="#22c55e" fill-opacity="0.8"/>
+  <rect x="140" y="130" width="200" height="6" rx="3" fill="#64748b"/>
+  <rect x="140" y="148" width="160" height="6" rx="3" fill="#64748b" fill-opacity="0.6"/>
+  <rect x="140" y="180" width="340" height="90" rx="8" fill="#14532d" fill-opacity="0.5" stroke="#16a34a" stroke-width="1"/>
+  <circle cx="170" cy="225" r="22" fill="#16a34a" fill-opacity="0.3"/>
+  <path d="M162 215l24 14-24 14V215z" fill="#fff"/>
+  <rect x="120" y="310" width="380" height="24" rx="6" fill="#1e293b"/>
+  <rect x="120" y="310" width="220" height="24" rx="6" fill="#16a34a" fill-opacity="0.7"/>
+  <rect x="560" y="120" width="180" height="220" rx="16" fill="#111827" stroke="#334155" stroke-width="2"/>
+  <rect x="580" y="145" width="140" height="90" rx="8" fill="#0f172a"/>
+  <rect x="580" y="255" width="90" height="8" rx="4" fill="#22c55e"/>
+  <rect x="580" y="275" width="120" height="6" rx="3" fill="#475569"/>
+  <rect x="180" y="390" width="440" height="24" rx="12" fill="#1e293b"/>
+  <rect x="200" y="430" width="120" height="80" rx="12" fill="#111827" stroke="#334155"/>
+  <rect x="340" y="430" width="120" height="80" rx="12" fill="#111827" stroke="#334155"/>
+  <rect x="480" y="430" width="120" height="80" rx="12" fill="#111827" stroke="#334155"/>
+  <rect x="88" y="500" width="88" height="88" rx="22" fill="#16a34a"/>
+  <path d="M108 558V502h14.5c10.8 0 17.8 5.8 17.8 15.4 0 6.2-3.1 10.8-8.4 13.1L144 558h-15.2l-9.8-12.8h-3v12.8H108zm14-24.2h.8c4.8 0 7.4-2.2 7.4-6.1 0-3.8-2.6-6-7.4-6h-.8v12.1z" fill="#fff"/>
+  <path d="M146 558V502h22.5c9.8 0 15.8 5.1 15.8 13.2 0 5.6-2.8 9.8-7.8 11.8V540c6.2 1.4 9.8 5.8 9.8 12.2 0 9.1-6.6 14.8-17.2 14.8H146zm14-36.8h6.8c3.8 0 6-1.8 6-4.8 0-3-2.2-4.8-6-4.8h-6.8v9.6zm0 22.4h7.6c4.2 0 6.6-2 6.6-5.4 0-3.4-2.4-5.4-6.6-5.4h-7.6V543.6z" fill="#fff"/>
+  <text x="200" y="545" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Kedar Edits Studio</text>
+  <text x="200" y="572" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="14">Professional Video Editing Workspace</text>
+</svg>
